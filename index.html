@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Event Announcement</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">Tech Fest 2025</div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h1>Annual Tech Fest 2025</h1>
+            <h2>Join the Innovation!</h2>
+            <p>A three-day extravaganza of technology, innovation, and networking opportunities for college students.</p>
+            <button id="register-btn">Register Now</button>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section id="events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="event-cards">
+                <div class="card">
+                    <div class="card-date">May 15, 2025</div>
+                    <h3>Hackathon Challenge</h3>
+                    <p>48-hour coding competition with amazing prizes. Build solutions for real-world problems.</p>
+                    <p class="time">9:00 AM - 6:00 PM</p>
+                    <a href="events.html" class="know-more">Know More</a>
+                </div>
+                <div class="card">
+                    <div class="card-date">May 16, 2025</div>
+                    <h3>Tech Talks</h3>
+                    <p>Industry experts share insights on emerging technologies and career opportunities.</p>
+                    <p class="time">10:00 AM - 3:00 PM</p>
+                    <a href="events.html" class="know-more">Know More</a>
+                </div>
+                <div class="card">
+                    <div class="card-date">May 17, 2025</div>
+                    <h3>Project Exhibition</h3>
+                    <p>Showcase your innovative projects and get feedback from industry professionals.</p>
+                    <p class="time">11:00 AM - 5:00 PM</p>
+                    <a href="events.html" class="know-more">Know More</a>
+                </div>
+                <div class="card">
+                    <div class="card-date">May 18, 2025</div>
+                    <h3>Networking Mixer</h3>
+                    <p>Connect with fellow students, alumni, and potential employers in a casual setting.</p>
+                    <p class="time">4:00 PM - 7:00 PM</p>
+                    <a href="events.html" class="know-more">Know More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="registration">
+        <div class="container">
+            <h2 class="section-title">Register Now</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+                <div class="form-group">
+                    <label for="college">College Name</label>
+                    <input type="text" id="college" name="college" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="event">Select Event</label>
+                    <select id="event" name="event" required>
+                        <option value="">-- Select an event --</option>
+                        <option value="hackathon">Hackathon Challenge</option>
+                        <option value="techtalks">Tech Talks</option>
+                        <option value="exhibition">Project Exhibition</option>
+                        <option value="networking">Networking Mixer</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Submit Registration</button>
+            </form>
+            <div id="success-message" class="hidden">
+                Thank you for registering! We'll send you more details via email soon.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Tech Fest 2025</h3>
+                    <p>Innovate. Connect. Inspire.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 College Tech Fest. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
